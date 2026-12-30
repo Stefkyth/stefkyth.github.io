@@ -17,4 +17,9 @@ h2{font-size:1.1875rem;line-height:1.3;margin:0 0 .4rem}
 section p{margin:0;max-width:40rem}
 main{padding-top:1rem;padding-bottom:2rem}
 footer{border-top:1px solid var(--line);color:var(--quiet);padding:1.5rem 0 3rem}
+:lang(ar) h1,:lang(hi) h1{letter-spacing:0;line-height:1.3}
+nav{padding-bottom:.75rem}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.25rem}
+nav a{display:inline-block;padding:.45rem 0;color:inherit}
+nav a[aria-current]{font-weight:700;text-decoration:none}
 @media (min-width:48rem){section{display:grid;grid-template-columns:15rem 1fr;gap:2.5rem}h2{margin:0}}
