@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "app.seenfonia",
       "sha256_cert_fingerprints": [
-        "D2:02:00:1A:27:F5:74:4C:BD:FF:35:6B:E4:0D:BA:FC:EA:7D:82:6F:1F:6A:E3:DF:EF:ED:BE:87:DE:FB:4F:27"
+        "D2:02:00:1A:27:F5:74:4C:BD:FF:35:6B:E4:0D:BA:FC:EA:7D:82:6F:1F:6A:E3:DF:EF:ED:BE:87:DE:FB:4F:27",
+        "B5:A1:BE:18:A8:68:49:42:D2:10:51:0D:96:FB:5A:F7:0B:5B:38:88:F2:3F:DD:A5:EA:D8:16:C1:DE:09:CE:62"
       ]
     }
   }
